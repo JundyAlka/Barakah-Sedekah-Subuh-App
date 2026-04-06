@@ -1,102 +1,73 @@
-# 🕌 Barakah Fajar - Daily Sedekah Subuh Tracker
+# 🕌 Barakah Fajar: Istiqomah Sedekah, Raih Berkah Subuh
 
-[![Flutter](https://img.shields.io/badge/Flutter-v3.0+-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore%20%7C%20Storage-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-
-> **"Sedekah yang paling utama adalah sedekah pada waktu Subuh."** 
-> *Barakah Fajar membantu Anda membangun kebiasaan mulia ini setiap hari dengan antarmuka premium dan fitur kolaboratif.*
+![App Banner](https://img.shields.io/badge/Status-Premium_Build-4CAF50?style=for-the-badge&logo=flutter)
+![Aesthetics](https://img.shields.io/badge/Design-Glassmorphic-FF6F00?style=for-the-badge)
+![Security](https://img.shields.io/badge/Safe_%26_Secure-Verified-0277BD?style=for-the-badge)
 
 ---
 
-## ✨ Features
+### 🌖 Memperkenalkan Barakah Fajar
+**Barakah Fajar** bukan sekadar pelacak sedekah biasa—ia adalah pendamping spiritual digital yang dirancang untuk membantu Anda membangun kebiasaan mulia di waktu paling berkah dalam sehari: **Waktu Subuh**.
 
-### 🌖 Dynamic Experience
-- **Premium UI/UX**: Designed with a focus on aesthetics—glassmorphism, vibrant gradients, and smooth micro-animations.
-- **Theme Awareness**: Intelligent Light and Dark modes that adapt to your environment, switching from refreshing "Sunrise" whites to deep, focused "Dawn" greens.
+Aplikasi ini menyatukan keindahan antarmuka modern dengan kedalaman makna spiritual, menciptakan pengalaman yang memotivasi untuk terus berbuat baik setiap pagi.
 
-### 🕌 Core Tracking
-- **Easy Logging**: Record your daily Subuh charity with just a few taps.
-- **Mission System**: Set personal goals (e.g., "7 Days Consistency") and earn rewards.
-- **Visual Analytics**: Track your progress with elegant charts and consistency heatmaps.
-
-### 👥 Collaborative Circles
-- **Charity Groups**: Join or create 'Circles' with family and friends.
-- **Leaderboards**: Friendly motivation through collective giving statistics.
-- **Private & Secure**: Shared goals without exposing sensitive personal data.
-
-### 🔔 Smart Reminders
-- **Precise Timing**: Never miss the Subuh window with intelligent, battery-efficient notifications.
-- **Daily Inspiration**: Receive spiritually uplifting quotes to start your day.
+> [!NOTE]
+> *"Sedekah yang paling utama adalah sedekah pada waktu Subuh."*  
+> Barakah Fajar hadir untuk memastikan Anda tidak pernah melewatkan kesempatan emas ini.
 
 ---
 
-## 🏗️ Architecture
+## ✨ Keunggulan Utama
+
+### 🏆 Pengalaman Visual Premium
+Dibangun dengan prinsip desain **Glassmorphism**, Barakah Fajar menawarkan antarmuka yang sangat indah, dinamis, dan responsif. Setiap elemen dirancang untuk memberikan ketenangan visual saat Anda memulai hari.
+- **Dynamic Sunrise Theme**: Latar belakang yang berubah secara cerdas mengikuti tema perangkat Anda—dari hijau dawn yang tenang hingga putih fajar yang menyegarkan.
+- **Smooth Micro-Animations**: Animasi halus pada setiap tombol dan transisi halaman untuk pengalaman pengguna yang tak terlupakan.
+
+### 👥 Kolaborasi Kebaikan (Charity Circles)
+Berbuat baik terasa lebih ringan saat dilakukan bersama.
+- **Circles**: Buat atau bergabunglah dengan lingkaran sedekah bersama keluarga, sahabat, atau komunitas.
+- **Shared Vision**: Pantau statistik kolektif lingkaran Anda tanpa mengorbankan privasi data pribadi masing-masing anggota.
+
+### 🎯 Gamifikasi & Target (Missions)
+Ubah niat menjadi aksi nyata dengan sistem target yang memotivasi.
+- **Achievement & Tiers**: Dapatkan apresiasi virtual atas konsistensi Anda—dari 'Pencari Berkah' hingga 'Pejuang Fajar'.
+- **Daily Missions**: Selesaikan tantangan harian dan mingguan untuk menjaga semangat istiqomah Anda.
+
+### 🔔 Pengingat Cerdas & Inspirasi
+- **Smart Notifications**: Notifikasi terjadwal yang hemat baterai untuk mengingatkan Anda di jendela waktu Subuh yang tepat.
+- **Spiritual Quotes**: Awali pagi dengan kutipan inspiratif dan hadits pilihan yang muncul setiap kali Anda membuka aplikasi.
+
+---
+
+## 🏗️ Filosofi Produk
+
+Aplikasi ini dibangun dengan landasan teknologi mutakhir namun tetap menjaga kesederhanaan penggunaan:
 
 ```mermaid
-graph TD
-    A[UI / Presentation] --> B[Riverpod Controllers]
-    B --> C[Domain Entities]
-    B --> D[Data Repositories]
-    D --> E[(Firebase Auth)]
-    D --> F[(Cloud Firestore)]
-    D --> G[(Firebase Storage)]
-    H[Services] --> I[Local Notifications]
-    H --> J[Shared Preferences]
+graph LR
+    A["Niat (Intent)"] --> B["Aksi (Action)"]
+    B --> C["Konsistensi (Habit)"]
+    C --> D["Keberkahan (Barakah)"]
+    
+    style A fill:#e8f5e9,stroke:#2e7d32
+    style B fill:#e8f5e9,stroke:#2e7d32
+    style C fill:#c8e6c9,stroke:#1b5e20
+    style D fill:#81c784,stroke:#1b5e20,stroke-width:4px
 ```
 
 ---
 
-## 🛠️ Getting Started
-
-### 1. Prerequisites
-- Flutter SDK (v3.0 or higher)
-- Firebase Account
-
-### 2. Configuration
-The project uses `flutter_dotenv` to keep API keys secure. 
-1. Copy `.env.example` to `.env`:
-   ```bash
-   cp .env.example .env
-   ```
-2. Fill in your Firebase configuration keys in the `.env` file. **Never commit your `.env` file to version control.**
-
-### 3. Installation
-```bash
-# Clone the repository
-git clone https://github.com/JundyAlka/Barakah-Sedekah-Subuh-App.git
-
-# Install dependencies
-flutter pub get
-
-# Run the app
-flutter run
-```
+## 🔒 Privasi & Keamanan
+Kami percaya bahwa amal ibadah adalah antara Anda dan Sang Pencipta.
+- **Data Encrypted**: Seluruh catatan kebaikan Anda disimpan secara aman dan terenkripsi menggunakan infrastruktur cloud terbaik.
+- **Local Privacy**: Dukungan otentikasi biometrik untuk memastikan catatan Anda tetap pribadi.
 
 ---
 
-## 📸 Screenshots
-
-| Dashboard | Mission | History | Profiles |
-| :---: | :---: | :---: | :---: |
-| ![Dashboard](https://via.placeholder.com/200x400?text=Dashboard) | ![Mission](https://via.placeholder.com/200x400?text=Mission) | ![History](https://via.placeholder.com/200x400?text=History) | ![Profile](https://via.placeholder.com/200x400?text=Profile) |
+> [!IMPORTANT]
+> **Barakah Fajar** adalah aplikasi eksklusif yang dirancang untuk penggunaan pribadi dan komunitas terbatas. Aplikasi ini mewakili standar baru dalam integrasi teknologi digital dengan nilai-alih spiritual harian.
 
 ---
 
-## 🔒 Security
-This application implements:
-- **Firebase App Check**: Multi-layered protection against unauthorized access.
-- **Local Env Management**: Critical API keys are stored in excluded env files.
-- **Flutter Secure Storage**: Encrypted storage for sensitive session tokens.
-
----
-
-## 🤝 Contributing
-Contributions are welcome! If you have suggestions for improvement, please open an issue or submit a pull request.
-
----
-
-## 📜 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-Developed with ❤️ by [JundyAlka](https://github.com/JundyAlka)
+*Dikembangkan dengan penuh dedikasi oleh [JundyAlka](https://github.com/JundyAlka)*

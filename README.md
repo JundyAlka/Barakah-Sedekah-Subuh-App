@@ -40,28 +40,29 @@ Ubah niat menjadi aksi nyata dengan sistem target yang memotivasi.
 
 ---
 
-## 🏗️ Filosofi Produk
+## 🏗️ Struktur Arsitektur
 
-Aplikasi ini dibangun dengan landasan teknologi mutakhir namun tetap menjaga kesederhanaan penggunaan:
+Meskipun sederhana digunakan, **Barakah Fajar** dibangun di atas fondasi teknologi yang sangat solid dan modern untuk menjamin performa terbaik.
 
 ```mermaid
-graph LR
-    A["Niat (Intent)"] --> B["Aksi (Action)"]
-    B --> C["Konsistensi (Habit)"]
-    C --> D["Keberkahan (Barakah)"]
-    
-    style A fill:#e8f5e9,stroke:#2e7d32
-    style B fill:#e8f5e9,stroke:#2e7d32
-    style C fill:#c8e6c9,stroke:#1b5e20
-    style D fill:#81c784,stroke:#1b5e20,stroke-width:4px
+graph TD
+    A[UI / Presentation Layer] --> B[Riverpod State Controllers]
+    B --> C[Domain & Business Logic]
+    B --> D[Data Repositories]
+    D --> E[(Firebase Auth)]
+    D --> F[(Cloud Firestore)]
+    D --> G[(Firebase Storage)]
+    H[Core Services] --> I[Notification Engine]
+    H --> J[Secure Environment Management]
 ```
 
 ---
 
-## 🔒 Privasi & Keamanan
+## 🔒 Privasi & Keamanan Dasar
 Kami percaya bahwa amal ibadah adalah antara Anda dan Sang Pencipta.
 - **Data Encrypted**: Seluruh catatan kebaikan Anda disimpan secara aman dan terenkripsi menggunakan infrastruktur cloud terbaik.
 - **Local Privacy**: Dukungan otentikasi biometrik untuk memastikan catatan Anda tetap pribadi.
+- **Environment Hardening**: Seluruh kunci infrastruktur (API Keys) diisolasi secara ketat dan terlindungi dari akses publik.
 
 ---
 

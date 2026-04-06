@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "604934438775",
+    "project_id": "sedekah-subuh-app",
+    "storage_bucket": "sedekah-subuh-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604934438775:android:7dbbe2bd18648746eaeb72",
+        "android_client_info": {
+          "package_name": "com.sedekah.subuh.sedekah_subuh_harian"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "604934438775-q8njhg7busm1nkd48paude9gq1cgiuir.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-R3JcuDR8TdBKv38Gi12n2HODbTE_GDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "604934438775-q8njhg7busm1nkd48paude9gq1cgiuir.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "604934438775-c1q7fp0600tc5629vi0t5ur9tjp5ee0o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sedekah.subuh.sedekahSubuhHarian"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
